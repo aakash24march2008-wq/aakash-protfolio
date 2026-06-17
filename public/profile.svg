@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#111827"/>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="400" y2="400">
+      <stop stop-color="#1e293b"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="400" y2="400">
+      <stop stop-color="#3b82f6"/>
+      <stop offset="0.5" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <circle cx="200" cy="160" r="70" fill="#334155"/>
+  <ellipse cx="200" cy="310" rx="100" ry="80" fill="#334155"/>
+  <circle cx="200" cy="160" r="72" stroke="url(#ring)" stroke-width="3" fill="none" opacity="0.5"/>
+  <text x="200" y="380" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#64748b">Aakash P</text>
+</svg>
